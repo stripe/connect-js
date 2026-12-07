@@ -229,7 +229,7 @@ export type CapitalFinancingManualPaymentPresentationMode =
   | "inline"
   | "overlay";
 
-export type IntervalType = "day" | "week" | "month" | "quarter" | "year";
+export type IntervalType = "day" | "week" | "month";
 
 export type ReportName = "gross_volume" | "net_volume";
 
